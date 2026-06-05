@@ -1,6 +1,8 @@
 import re
 import sys
 
+import utils.transport
+import utils.session
 # Define the PostgreSQL schema for employees table
 CREATE_Table_SQL = """
 -- Employees Table Schema
