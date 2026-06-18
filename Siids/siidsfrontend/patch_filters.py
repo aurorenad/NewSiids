@@ -1,5 +1,7 @@
 import sys
 
+import utils.transport
+import utils.session
 file_path = "d:/PROGRAMMING/RRA/siids/Siids/Siids/siidsfrontend/src/Components/StockManagement.jsx"
 
 with open(file_path, "r", encoding="utf-8") as f:
